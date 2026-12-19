@@ -1,0 +1,12 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Yanyan Piso WiFi Hub</title><style>
+body{margin:0;background:#0b0f17;color:#e2e8f0;font-family:sans-serif;padding:24px}h1{color:#2dd4bf;margin:0 0 8px}p{color:#94a3b8;margin:0 0 24px}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}.c{background:#161b22;border:1px solid #262d37;border-radius:12px;padding:18px}
+h3{margin:0 0 8px;color:#fff}a{display:inline-block;margin-top:10px;padding:10px 16px;background:#0d9488;color:#fff;text-decoration:none;border-radius:8px;font-weight:700}
+</style></head><body>
+<h1>⚡ Yanyan Piso WiFi — Official Firmware & OS Hub</h1><p>One firmware for Hotspot, Vendo and Subscribers (Orange Pi, RPi, Mini PC, MikroTik & NodeMCU)</p>
+<div class="g">
+<div class="c"><h3>Orange Pi / RPi / Mini PC</h3><p>Central Server OS Images (Armbian / Ubuntu x86)</p><a href="https://armbian.com" target="_blank">Get OS Image ↗</a></div>
+<div class="c"><h3>NodeMCU Vendo Firmware</h3><p>Universal ESP8266 Multi-Vendo Firmware (V1..V6+)</p><a href="YanFi_Node_MASTER.ino" download>⬇ Download .ino</a></div>
+<div class="c"><h3>MikroTik Controller Script</h3><p>RouterOS API, yanfi.com DNS & Walled Garden Setup</p><a href="YANYAN_MIKROTIK_MASTER.rsc" download>⬇ Download .rsc</a></div>
+<div class="c"><h3>SD Card Flash Tools</h3><p>BalenaEtcher & Rufus OS Image Writers</p><a href="https://balena.io" target="_blank">Get Etcher ↗</a></div>
+</div></body></html>   
